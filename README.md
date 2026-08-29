@@ -45,6 +45,9 @@ These are still mostly text-based
 * [AgentLLM](https://github.com/idosal/AgentLLM)
 * [LaVague](https://github.com/lavague-ai/LaVague)
 
+#### Source available
+* [Agent QA](https://github.com/vostride/agent-qa): Authors and runs natural-language web application regression tests with deterministic checks, optional LLM-based grading, and reviewable run evidence. FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
+
 #### Closed source
 * [OpenAI Operator](https://operator.chatgpt.com/): A system using the Computer-Using Agent (CUA) model to interact with the user interface and ask for clarification from the user in your browser.
 * [Google Project Mariner](https://deepmind.google/technologies/project-mariner/): Browser extention to interact with pages.
